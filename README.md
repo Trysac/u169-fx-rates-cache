@@ -1,12 +1,12 @@
 # fx-rates-cache
 
-![Build Status](https://github.com/u169-fx-rates-cache/actions/workflows/ci.yml/badge.svg)
+[![CI](https://github.com/Trysac/u169-fx-rates-cache/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u169-fx-rates-cache/actions/workflows/ci.yml)
 
 Applications that convert money often call rates APIs repeatedly, rely on floating-point arithmetic, and ignore that rates are published per business day. This library converts amounts with 28-digit Decimal precision, uses a pluggable source for rates, caches results by date, transparently resolves non-publishing days (weekends/holidays) via a configurable lookback, and reports the effective rate date.
 
 ## Installation
 
-`pip install fx-rates-cache`
+Not published to PyPI yet. Install it from GitHub: `pip install "git+https://github.com/Trysac/u169-fx-rates-cache"`
 
 ## Usage
 
